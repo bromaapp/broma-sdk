@@ -22,7 +22,7 @@ from dataclasses import dataclass
 from typing import Any, Dict, Iterable, List, Optional, Union
 
 __all__ = ["Broma", "BromaError", "BrowserEndpoint", "DEFAULT_PORT"]
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 DEFAULT_PORT = 47821
 

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "broma-sdk"
-version = "0.1.0"
+version = "0.1.1"
 description = "Drive the Broma antidetect browser from Python: profiles, proxies, flows, and a CDP endpoint for Playwright or Selenium."
 readme = "README.md"
 requires-python = ">=3.8"

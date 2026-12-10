@@ -1,6 +1,6 @@
 {
   "name": "broma-sdk",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Drive the Broma antidetect browser from Node.js: profiles, proxies, flows, and a CDP endpoint for Puppeteer or Playwright.",
   "type": "module",
   "main": "./src/index.js",
